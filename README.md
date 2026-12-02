@@ -29,9 +29,13 @@
       </a>
     </td>
     <td>
+        <img src="https://nightscout.jamespg.uk/bg.svg" alt="Blood glucose" width="600">
+    </td>
+    <td>
       <a href="https://www.jamespg.uk/">
         <img src="footerbannerright.png" width="100%" alt="Personal Website">
       </a>
     </td>
   </tr>
 </table>
+
