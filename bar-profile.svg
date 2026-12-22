@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="30" viewBox="0 0 120 30">
+    <defs>
+        <clipPath id="s">
+            <polygon points="10,0 120,0 120,20 110,30 0,30 0,10" />
+        </clipPath>
+    </defs>
+    <polygon points="10,0 120,0 120,20 110,30 0,30 0,10" fill="#137a7f" />
+    <polygon points="10,0 120,0 120,20 110,30 0,30 0,10" fill="none" stroke="#000" stroke-width="4" clip-path="url(#s)" />
+    <text x="60" y="20" text-anchor="middle" font-family="Verdana,DejaVu Sans,sans-serif" font-size="13" font-weight="bold" fill="#fff">Profile</text>
+</svg>

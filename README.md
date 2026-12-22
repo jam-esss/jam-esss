@@ -1,41 +1,53 @@
-<div align="center">
-    <img src="banner.png" width="100%" alt="Banner">
-</div>
+<p align="center">
+  <img src="banner.svg" alt="The 01 Lounge: jam-esss" width="100%">
+</p>
 
----
+<p align="center">
+  <img src="splash.png" alt="Background" width="100%">
+</p>
 
-<table>
+<table align="center" width="100%">
   <tr>
-    <td><img src="games/apexlegends.png" width="100%" alt="Apex Legends"></td>
-    <td><img src="games/arcraiders.png" width="100%" alt="Arc Raiders"></td>
-    <td><img src="games/boneworks.png" width="100%" alt="Boneworks"></td>
-    <td><img src="games/cyberpunk2077.png" width="100%" alt="Cyberpunk 2077"></td>
-    <td><img src="games/forzahorizon6.png" width="100%" alt="Forza Horizon 6"></td>
+    <td colspan="2">
+      <img src="spacer.svg" alt="" width="2000" height="1">
+    </td>
   </tr>
   <tr>
-    <td><img src="games/hogwartslegacy.png" width="100%" alt="Hogwarts Legacy"></td>
-    <td><img src="games/horizonzerodawn.png" width="100%" alt="Horizon Zero Dawn"></td>
-    <td><img src="games/seaofthieves.png" width="100%" alt="Sea of Thieves"></td>
-    <td><img src="games/thelegendofzeldabreathofthewild.png" width="100%" alt="Zelda BOTW"></td>
-    <td><img src="games/watchdogs.png" width="100%" alt="Watch_Dogs"></td>
+    <th><img src="bar-user.svg" height="24" alt="jam-esss"></th>
+    <th><img src="bar-profile.svg" height="24" alt="Profile"></th>
+  </tr>
+  <tr>
+    <td align="center" valign="top">
+      <img src="https://github.com/jam-esss.png?size=240" alt="jam-esss avatar" width="176"><br>
+      <sub>
+        <b>Member</b><br>
+        Jan 2004<br>
+        Posts: 3,939<br>
+        Location: Essex<br>
+        Status: 🟢 Online
+      </sub>
+    </td>
+    <td valign="top">
+      <b>Interests:</b> Programming, video-games, travel, photography, self-development.<br>
+      <b>Languages:</b> PHP & JavaScript, dabbling in others.<br>
+      <b>Spoken:</b> English, Japanese, Dutch, German.<br>
+      <b>Programs:</b> Firefox, PHPStorm, VSCode, Git.<br>
+      <b>Favourite Framework:</b> <a href="https://github.com/matalaweb/laravel-nintendogs">Laravel</a><br><br>
+      <b>About Me:</b><br>
+      Hi, I'm James. I'm currently working at <a href="https://www.am-sg.co.uk/">AM Specialists Group Ltd</a> as a Junior Web Developer, working on our in-house health and safety portal.<br>
+      I'm also a Computer Science student at the <a href="https://online.essex.ac.uk/">University of Essex Online</a>.
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center">
+      <img src="https://nightscout.jamespg.uk/bg.svg" alt="My current blood glucose" width="176">
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center">
+      <a href="https://www.jamespg.uk/"><img src="link-website.svg" alt="Website" height="24"></a>
+      <a href="https://www.linkedin.com/in/jamesssss/"><img src="link-linkedin.svg" alt="LinkedIn" height="24"></a>
+      <a href="https://www.youtube.com/watch?v=dQw4w9WgXcQ"><img src="link-email.svg" alt="Email" height="24"></a>
+    </td>
   </tr>
 </table>
-
-<table>
-  <tr>
-    <td>
-      <a href="https://www.linkedin.com/in/jamesssss/">
-        <img src="footerbannerleft.png" width="100%" alt="LinkedIn">
-      </a>
-    </td>
-    <td>
-        <img src="https://nightscout.jamespg.uk/bg.svg" alt="Blood glucose" width="600">
-    </td>
-    <td>
-      <a href="https://www.jamespg.uk/">
-        <img src="footerbannerright.png" width="100%" alt="Personal Website">
-      </a>
-    </td>
-  </tr>
-</table>
-

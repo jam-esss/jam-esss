@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="110" height="30" viewBox="0 0 110 30" font-family="Verdana,DejaVu Sans,sans-serif">
+    <polygon points="10,1 109,1 109,20 100,29 1,29 1,10" fill="#137a7f" stroke="#000" stroke-width="2" />
+    <text x="55" y="20" text-anchor="middle" font-size="13" font-weight="bold" fill="#fff">Website</text>
+</svg>
